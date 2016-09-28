@@ -1,1 +1,1 @@
-* [Howtos] / best practices
+* HowTos / best practices
