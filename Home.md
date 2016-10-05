@@ -1,1 +1,1 @@
-* [[Howtos]] / best practices
+See documentation at http://occiware.github.io
